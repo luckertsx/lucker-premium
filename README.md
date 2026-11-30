@@ -5,7 +5,7 @@ Feito por [Adelmo Trevisan](https://github.com/luckertsx) para a [Lucker.dev](ht
 
 🔗 **Veja funcionando:** [lanchonete](https://sites-itapema.pages.dev/lanchonete/) · [pizzaria](https://sites-itapema.pages.dev/pizzaria/) · [barbearia](https://sites-itapema.pages.dev/barbearia/) · [pet shop](https://sites-itapema.pages.dev/petshop/) · [floricultura](https://sites-itapema.pages.dev/floricultura/) · [manicure](https://sites-itapema.pages.dev/unhas/)
 
-![Ramos](prints/ramos-1.jpg)
+![Ramos](print-ramos-1.jpg)
 
 ## Como funciona
 
@@ -41,8 +41,8 @@ window.NEGOCIO = {
 
 Todo pedido ou agendamento sai **pronto no WhatsApp** do comércio, sem comissão.
 
-![Interativos](prints/interativos-1.jpg)
-![Agendas](prints/interativos-2.jpg)
+![Interativos](print-interativos-1.jpg)
+![Agendas](print-interativos-2.jpg)
 
 ## Destaques técnicos
 
@@ -56,7 +56,7 @@ Todo pedido ou agendamento sai **pronto no WhatsApp** do comércio, sem comissã
 
 ```bash
 git clone https://github.com/luckertsx/lucker-premium
-# coloque fotos em fotos/<ramo>/ e abra exemplo/index.html
+# crie uma pasta com index.html + config.js (veja o exemplo acima) e coloque as fotos em fotos/<ramo>/
 ```
 
 > As fotos dos sites publicados são do [Pexels](https://www.pexels.com) (uso livre) e não estão neste repositório.
